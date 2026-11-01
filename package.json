@@ -1,0 +1,19 @@
+{
+  "name": "fifaworldcup",
+  "version": "1.2.13",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@visuallyjs/browser-ui": "1.2.13",
+    "@visuallyjs/open-football-worldcup-datasource": "file:./open-football-worldcup-datasource-1.0.3.tgz"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}
